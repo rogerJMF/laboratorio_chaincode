@@ -1,0 +1,7 @@
+semana4/chaincode/vendor/
+semana4/chaincode/supplycc
+semana4/api/node_modules/
+*.tar.gz
+*.block
+*.pb
+*.log
